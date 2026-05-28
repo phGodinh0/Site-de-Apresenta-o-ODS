@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agenda 2030 & ODS — Cidades do Interior Paulista</title>
+    <link rel="icon" type="image/png" href="ods-fav.png">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <a class="nav-logo" href="#">
+        <span class="nav-logo-etiqueta">ODS</span>
+        Agenda 2030 — Interior Paulista
+      </a>
+      <div class="nav-links">
+        <button class="nav-btn ativo" onclick="irParaPagina('inicio', this)">
+          Início
+        </button>
+        <button class="nav-btn" onclick="irParaPagina('ods', this)">
+          Agenda 2030
+        </button>
+        <button class="nav-btn" onclick="irParaPagina('cidades', this)">
+          Cidades
+        </button>
+        <button class="nav-btn" onclick="irParaPagina('comparativo', this)">
+          Comparativo
+        </button>
+      </div>
+    </nav>
+
+    <div id="pagina-inicio" class="pagina ativa">
+      <div class="hero">
+        <div class="hero-destaque">Trabalho Escolar · IDSC-BR 2026</div>
+        <h1>Desenvolvimento Sustentável no <em>Interior Paulista</em></h1>
+        <p>
+          Análise do Índice de Desenvolvimento Sustentável das Cidades
+          Brasileiras (IDSC-BR) em cinco municípios da Região Metropolitana de
+          Campinas e Piracicaba, à luz da Agenda 2030 da ONU.
+        </p>
+        <div class="hero-acoes">
+          <button
+            class="btn-verde"
+            onclick="
+              irParaPagina('cidades', document.querySelectorAll('.nav-btn')[2])
+            "
+          >
+            Ver cidades
+          </button>
+          <button
+            class="btn-fantasma"
+            onclick="
+              irParaPagina('ods', document.querySelectorAll('.nav-btn')[1])
+            "
+          >
+            O que são os ODS?
+          </button>
+        </div>
+      </div>
+
+      <div class="faixa-estatisticas">
+        <div class="estatistica-item">
+          <div class="estatistica-numero">5.570</div>
+          <div class="estatistica-rotulo">Municípios<br />avaliados</div>
+        </div>
+        <div class="estatistica-item">
+          <div class="estatistica-numero">17</div>
+          <div class="estatistica-rotulo">Objetivos<br />ODS</div>
+        </div>
+        <div class="estatistica-item">
+          <div class="estatistica-numero">169</div>
+          <div class="estatistica-rotulo">Metas<br />globais</div>
+        </div>
+        <div class="estatistica-item">
+          <div class="estatistica-numero">49,9</div>
+          <div class="estatistica-rotulo">Média<br />nacional</div>
+        </div>
+        <div class="estatistica-item">
+          <div class="estatistica-numero">5</div>
+          <div class="estatistica-rotulo">Cidades<br />analisadas</div>
+        </div>
+        <div class="estatistica-item">
+          <div class="estatistica-numero">2030</div>
+          <div class="estatistica-rotulo">Meta<br />global</div>
+        </div>
+      </div>
+
+      <div class="secao">
+        <div class="secao-rotulo">O Índice</div>
+        <div class="secao-titulo">O que é o IDSC-BR?</div>
+        <div class="secao-descricao">
+          Ferramenta criada pelo Instituto Cidades Sustentáveis e pela SDSN
+          (rede vinculada à ONU) para monitorar todos os municípios brasileiros
+          com base nas metas da Agenda 2030.
+        </div>
+        <div class="grade-info">
+          <div class="info-card">
+            <div class="info-card-icone">
+              <svg viewBox="0 0 24 24">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+              </svg>
+            </div>
+            <h4>~100 Indicadores</h4>
+            <p>
+              Dados de IBGE, DataSUS, Inep e ministérios federais, distribuídos
+              entre os 17 ODS.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card-icone">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <h4>Escala 0 a 100</h4>
+            <p>
+              Nota individual por ODS e pontuação geral. Classifica municípios
+              em cinco níveis: Muito Baixo, Baixo, Médio, Alto e Muito Alto.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card-icone">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path
+                  d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                />
+              </svg>
+            </div>
+            <h4>1º no mundo</h4>
+            <p>
+              O Brasil é o primeiro país a monitorar sistematicamente todos os
+              seus municípios com base na Agenda 2030.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card-icone">
+              <svg viewBox="0 0 24 24">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <h4>Dados oficiais</h4>
+            <p>
+              Todas as informações são extraídas de bases públicas nacionais,
+              garantindo transparência e comparabilidade.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="secao"
+        style="
+          padding-top: 0;
+          background: var(--card-fundo);
+          border-top: 1px solid var(--borda);
+        "
+      >
+        <div class="secao-rotulo" style="padding-top: 2rem">As Cidades</div>
+        <div class="secao-titulo">Municípios Estudados</div>
+        <div class="secao-descricao">
+          Cinco cidades do interior de São Paulo analisadas e comparadas entre
+          si e com a média nacional.
+        </div>
+        <div class="grade-cidades">
+          <div
+            class="cidade-card-inicio"
+            onclick="
+              irParaPagina('cidades', document.querySelectorAll('.nav-btn')[2]);
+              setTimeout(
+                () =>
+                  mostrarCidade(
+                    'americana',
+                    document.querySelectorAll('.aba-cidade')[0],
+                  ),
+                100,
+              );
+            "
+          >
+            <div class="cidade-card-inicio-nome">Americana</div>
+            <div class="cidade-card-inicio-meta">RMC · 57,79 pts</div>
+            <span class="nivel-etiqueta">Médio</span>
+          </div>
+
+          <div
+            class="cidade-card-inicio"
+            onclick="
+              irParaPagina('cidades', document.querySelectorAll('.nav-btn')[2]);
+              setTimeout(
+                () =>
+                  mostrarCidade(
+                    'stabarbara',
+                    document.querySelectorAll('.aba-cidade')[1],
+                  ),
+                100,
+              );
+            "
+          >
+            <div class="cidade-card-inicio-nome">Sta. Bárbara d'Oeste</div>
+            <div class="cidade-card-inicio-meta">RMC · 55,58 pts</div>
+            <span class="nivel-etiqueta">Médio</span>
+          </div>
+
+          <div
+            class="cidade-card-inicio"
+            onclick="
+              irParaPagina('cidades', document.querySelectorAll('.nav-btn')[2]);
+              setTimeout(
+                () =>
+                  mostrarCidade(
+                    'sumare',
+                    document.querySelectorAll('.aba-cidade')[2],
+                  ),
+                100,
+              );
+            "
+          >
+            <div class="cidade-card-inicio-nome">Sumaré</div>
+            <div class="cidade-card-inicio-meta">RMC · 51,01 pts</div>
+            <span class="nivel-etiqueta">Médio</span>
+          </div>
+
+          <div
+            class="cidade-card-inicio"
+            onclick="
+              irParaPagina('cidades', document.querySelectorAll('.nav-btn')[2]);
+              setTimeout(
+                () =>
+                  mostrarCidade(
+                    'piracicaba',
+                    document.querySelectorAll('.aba-cidade')[3],
+                  ),
+                100,
+              );
+            "
+          >
+            <div class="cidade-card-inicio-nome">Piracicaba</div>
+            <div class="cidade-card-inicio-meta">
+              Região Piracicaba · 50,09 pts
+            </div>
+            <span class="nivel-etiqueta">Médio</span>
+          </div>
+
+          <div
+            class="cidade-card-inicio"
+            onclick="
+              irParaPagina('cidades', document.querySelectorAll('.nav-btn')[2]);
+              setTimeout(
+                () =>
+                  mostrarCidade(
+                    'novaodessa',
+                    document.querySelectorAll('.aba-cidade')[4],
+                  ),
+                100,
+              );
+            "
+          >
+            <div class="cidade-card-inicio-nome">Nova Odessa</div>
+            <div class="cidade-card-inicio-meta">RMC · 57,79 pts</div>
+            <span class="nivel-etiqueta">Médio</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="pagina-ods" class="pagina">
+      <div class="ods-cabecalho">
+        <h2>Agenda 2030 e os 17 ODS</h2>
+        <p>
+          Adotada por 193 países em setembro de 2015, a Agenda 2030 propõe um
+          desenvolvimento que equilibra crescimento econômico, inclusão social e
+          proteção ambiental — com prazo para 2030.
+        </p>
+      </div>
+
+      <div class="secao">
+        <div class="secao-rotulo">Os Objetivos</div>
+        <div class="secao-titulo">
+          17 Objetivos de Desenvolvimento Sustentável
+        </div>
+        <div class="secao-descricao">
+          Cada objetivo é desdobrado em metas e indicadores mensuráveis. Todos
+          são interdependentes: avanços em um contribuem para o progresso dos
+          demais.
+        </div>
+        <div class="grade-ods" id="gradeOds"></div>
+      </div>
+
+      <div class="secao" style="padding-top: 0">
+        <div class="secao-rotulo">As Dimensões</div>
+        <div class="secao-titulo">Os 5 Ps da Agenda 2030</div>
+        <div class="secao-descricao">
+          Cinco dimensões interdependentes que estruturam o desenvolvimento
+          sustentável global.
+        </div>
+        <div class="grade-cinco-ps">
+          <div class="p-card">
+            <div class="p-card-letra">P</div>
+            <h4>Pessoas</h4>
+            <p>Erradicar pobreza e garantir dignidade e igualdade para todos</p>
+          </div>
+          <div class="p-card">
+            <div class="p-card-letra">P</div>
+            <h4>Planeta</h4>
+            <p>
+              Proteger os recursos naturais e combater as mudanças climáticas
+            </p>
+          </div>
+          <div class="p-card">
+            <div class="p-card-letra">P</div>
+            <h4>Prosperidade</h4>
+            <p>Garantir crescimento econômico inclusivo e trabalho decente</p>
+          </div>
+          <div class="p-card">
+            <div class="p-card-letra">P</div>
+            <h4>Paz</h4>
+            <p>Promover sociedades pacíficas, justas e sem violência</p>
+          </div>
+          <div class="p-card">
+            <div class="p-card-letra">P</div>
+            <h4>Parcerias</h4>
+            <p>
+              Fortalecer a cooperação global entre governos, empresas e
+              sociedade
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="secao" style="padding-top: 0">
+        <div class="secao-rotulo">O Índice</div>
+        <div class="secao-titulo">Classificação do IDSC-BR</div>
+        <div class="secao-descricao">
+          Sistema de pontuação de 0 a 100 com quatro níveis de desempenho.
+        </div>
+        <div class="grade-niveis">
+          <div class="nivel-card muito-baixo">
+            <div class="nivel-card-faixa">0–39,9</div>
+            <div class="nivel-card-nome">Muito Baixo</div>
+            <div class="nivel-card-descricao">
+              Situação crítica, exige intervenção urgente
+            </div>
+          </div>
+          <div class="nivel-card baixo">
+            <div class="nivel-card-faixa">40–49,9</div>
+            <div class="nivel-card-nome">Baixo</div>
+            <div class="nivel-card-descricao">
+              Situação preocupante, abaixo da média nacional
+            </div>
+          </div>
+          <div class="nivel-card medio">
+            <div class="nivel-card-faixa">50–59,9</div>
+            <div class="nivel-card-nome">Médio</div>
+            <div class="nivel-card-descricao">
+              Acima da média nacional, mas com lacunas
+            </div>
+          </div>
+          <div class="nivel-card alto">
+            <div class="nivel-card-faixa">60+</div>
+            <div class="nivel-card-nome">Alto / Muito Alto</div>
+            <div class="nivel-card-descricao">
+              Bom desempenho, referência positiva
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="pagina-cidades" class="pagina">
+      <div class="cidades-cabecalho-nav">
+        <h2>Análise por Cidade</h2>
+        <p>
+          Pontuação detalhada por ODS, pontos fortes e oportunidades de melhoria
+          para cada município
+        </p>
+        <div class="abas-cidades">
+          <button
+            class="aba-cidade ativa"
+            onclick="mostrarCidade('americana', this)"
+          >
+            Americana
+          </button>
+          <button
+            class="aba-cidade"
+            onclick="mostrarCidade('stabarbara', this)"
+          >
+            Santa Bárbara d'Oeste
+          </button>
+          <button class="aba-cidade" onclick="mostrarCidade('sumare', this)">
+            Sumaré
+          </button>
+          <button
+            class="aba-cidade"
+            onclick="mostrarCidade('piracicaba', this)"
+          >
+            Piracicaba
+          </button>
+          <button
+            class="aba-cidade"
+            onclick="mostrarCidade('novaodessa', this)"
+          >
+            Nova Odessa
+          </button>
+        </div>
+      </div>
+
+      <div id="painel-americana" class="painel-cidade ativo"></div>
+      <div id="painel-stabarbara" class="painel-cidade"></div>
+      <div id="painel-sumare" class="painel-cidade"></div>
+      <div id="painel-piracicaba" class="painel-cidade"></div>
+      <div id="painel-novaodessa" class="painel-cidade"></div>
+    </div>
+
+    <div id="pagina-comparativo" class="pagina">
+      <div class="comparativo-cabecalho">
+        <h2>Comparativo Geral</h2>
+        <p>
+          Pontuação geral, ranking e análise cruzada entre os cinco municípios
+          estudados
+        </p>
+      </div>
+
+      <div class="comparativo-secao">
+        <div class="grafico-comparativo-box">
+          <div class="grafico-comparativo-titulo">
+            Pontuação geral IDSC-BR — comparativo entre cidades
+          </div>
+          <div class="legenda">
+            <span class="legenda-item">
+              <span class="legenda-ponto" style="background: #10b981"></span>
+              Líderes do grupo
+            </span>
+            <span class="legenda-item">
+              <span class="legenda-ponto" style="background: #3b82f6"></span>
+              Santa Bárbara d'Oeste
+            </span>
+            <span class="legenda-item">
+              <span class="legenda-ponto" style="background: #f59e0b"></span>
+              Abaixo das demais
+            </span>
+            <span class="legenda-item">
+              <span class="legenda-linha-tracejada"></span>
+              Média nacional (49,9)
+            </span>
+          </div>
+          <div style="position: relative; height: 280px">
+            <canvas
+              id="graficoBarrasComparativo"
+              role="img"
+              aria-label="Gráfico de barras: Nova Odessa e Americana 57,79 pts; Santa Bárbara 55,58; Sumaré 51,01; Piracicaba 50,09."
+            >
+            </canvas>
+          </div>
+        </div>
+
+        <div class="grafico-comparativo-box">
+          <div class="grafico-comparativo-titulo">
+            Radar comparativo — ODS selecionados
+          </div>
+          <div class="legenda">
+            <span class="legenda-item"
+              ><span class="legenda-ponto" style="background: #10b981"></span
+              >Americana</span
+            >
+            <span class="legenda-item"
+              ><span class="legenda-ponto" style="background: #3b82f6"></span
+              >Sta. Bárbara</span
+            >
+            <span class="legenda-item"
+              ><span class="legenda-ponto" style="background: #f59e0b"></span
+              >Sumaré</span
+            >
+            <span class="legenda-item"
+              ><span class="legenda-ponto" style="background: #8b5cf6"></span
+              >Piracicaba</span
+            >
+            <span class="legenda-item"
+              ><span class="legenda-ponto" style="background: #ef4444"></span
+              >Nova Odessa</span
+            >
+          </div>
+          <div style="position: relative; height: 380px">
+            <canvas
+              id="graficoRadarComparativo"
+              role="img"
+              aria-label="Gráfico radar comparando seis ODS entre as cinco cidades."
+            >
+            </canvas>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 1.5rem">
+          <div
+            style="
+              font-size: 14px;
+              font-weight: 700;
+              font-family: &quot;Poppins&quot;, sans-serif;
+              color: var(--azul-escuro);
+              margin-bottom: 1rem;
+            "
+          >
+            Ranking de Desempenho
+          </div>
+          <div
+            style="
+              background: var(--card-fundo);
+              border: 1px solid var(--borda);
+              border-radius: 12px;
+              overflow: hidden;
+            "
+          >
+            <table class="tabela-ranking">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Município</th>
+                  <th>Pontuação</th>
+                  <th>Nível</th>
+                  <th>Posição nacional</th>
+                </tr>
+              </thead>
+              <tbody id="corpoRanking"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="grade-analises">
+          <div class="analise-box positiva">
+            <h4>ODS com melhores desempenhos</h4>
+            <p>
+              ODS 7 (Energia Limpa), ODS 13 (Ação Climática) e ODS 6
+              (Saneamento) aparecem como pontos fortes em todos os municípios,
+              refletindo a infraestrutura energética consolidada no estado de
+              São Paulo.
+            </p>
+          </div>
+          <div class="analise-box negativa">
+            <h4>Gargalos comuns</h4>
+            <p>
+              ODS 9 (Inovação), ODS 15 (Vida Terrestre) e ODS 17 (Parcerias) são
+              classificados como Muito Baixo em praticamente todos os municípios
+              — desafio estrutural que exige políticas de longo prazo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <strong>Agenda 2030 e os Objetivos de Desenvolvimento Sustentável</strong
+      ><br />
+      Trabalho escolar · Dados: Instituto Cidades Sustentáveis (IDSC-BR 2026) ·
+      ONU Brasil · IBGE
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+    <script src="scripts.js"></script>
+  </body>
+</html>
